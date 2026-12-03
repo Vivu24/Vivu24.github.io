@@ -4,294 +4,302 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Javier Tirado Portfolio</title>
-<meta name="description" content="Javier Tirado Ríos, programador de gameplay y sistemas en Unity (C#) y C++. Proyectos premiados, plataformas y contacto.">
-<meta name="theme-color" content="#0a1224">
-<meta property="og:title" content="Javier Tirado · Gameplay Programmer">
-<meta property="og:description" content="Programador de gameplay y sistemas en Unity y C++. Nominado al Premio Innovación de Gamepolis 2023.">
+<meta name="description" content="Javier Tirado Ríos, programador de gameplay y sistemas en Unity y C++. Nominado al Premio Innovación de Gamepolis 2023.">
+<meta property="og:title" content="Javier Tirado Ríos · Programador de gameplay">
+<meta property="og:description" content="Unity, C++ y audio con FMOD. Nominado al Premio Innovación de Gamepolis 2023.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffc928'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='700' text-anchor='middle' fill='%231c1500' font-family='sans-serif'%3EJT%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff4a1c'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='none' stroke='%23141414' stroke-width='3'/%3E%3Ctext x='16' y='22' font-size='14' font-weight='900' text-anchor='middle' fill='%23141414' font-family='Arial Black,sans-serif'%3EJT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  /* Idea: una pantalla de selección de fase. Premios como logros, proyectos como fases numeradas. */
-  --bg: #e8edf2;
-  --surface: #f6f8fa;
-  --ink: #0c1424;
-  --muted: #4a5870;
-  --line: #c3ceda;
-  --accent: #ffc928;
-  --accent-ink: #1c1500;
-  --accent-text: #8a5a00;
-  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
-  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Consolas, monospace;
+  /* Idea: cartel de juego impreso. Papel con grano, bloques de color planos, sellos en vez de medallas. */
+  --bg: #e9e9e4;
+  --surface: #f6f6f2;
+  --ink: #141414;
+  --muted: #55554f;
+  --line: #c9c9c0;
+  --accent: #ff4a1c;
+  --accent-text: #c2300a;
+  --blue: #2b4cff;
+  --green: #0f7b66;
+  --sun: #ffd23f;
+  --hl: #ffd23f;
+  --fixed-ink: #141414;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .08 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  --display: "Dela Gothic One", "Arial Black", Impact, system-ui, sans-serif;
+  --body: "Familjen Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0a1224;
-    --surface: #101b33;
-    --ink: #eaf0fb;
-    --muted: #9aa9c4;
-    --line: #22314f;
-    --accent-text: #ffc928;
+    --bg: #141414;
+    --surface: #1d1d1c;
+    --ink: #efeee8;
+    --muted: #a3a39b;
+    --line: #34342f;
+    --accent: #ff5a2e;
+    --accent-text: #ff7a55;
+    --hl: #6b5a12;
+    --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0a1224;
-  --surface: #101b33;
-  --ink: #eaf0fb;
-  --muted: #9aa9c4;
-  --line: #22314f;
-  --accent-text: #ffc928;
+  --bg: #141414;
+  --surface: #1d1d1c;
+  --ink: #efeee8;
+  --muted: #a3a39b;
+  --line: #34342f;
+  --accent: #ff5a2e;
+  --accent-text: #ff7a55;
+  --hl: #6b5a12;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
   color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; background-color: var(--bg); background-image: var(--grain); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--accent); color: #141414; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; font-synthesis: none; margin: 0; }
 
 a { color: inherit; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.wrap { width: min(1100px, 100% - 32px); margin-inline: auto; }
-.icon { width: 1.1em; height: 1.1em; flex: none; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
 
-/* Nav */
-.nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 2px solid var(--ink); }
-.nav .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 14px; }
-.brand { font-family: var(--font-display); font-weight: 700; font-size: 15px; letter-spacing: .04em; text-decoration: none; }
-.nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; font-family: var(--font-mono); font-size: 13px; }
-.nav a.link { text-decoration: none; color: var(--muted); }
-.nav a.link:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+/* Barra */
+.nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 2px solid var(--ink); }
+.nav .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 10px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; }
+.logo { display: inline-grid; place-items: center; width: 34px; height: 34px; background: var(--accent); color: var(--fixed-ink); border: 2px solid var(--fixed-ink); font-family: var(--display); font-size: 13px; }
+.nav ul { display: flex; flex-wrap: wrap; gap: 4px 22px; list-style: none; margin: 0; padding: 0; font-size: 15px; font-weight: 500; }
+.nav ul a { text-decoration: none; }
+.nav ul a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
-/* Hero */
-.hero-wrap { background: radial-gradient(circle, var(--line) 1px, transparent 1.6px) 0 0 / 22px 22px; border-bottom: 1px solid var(--line); }
-.hero { padding-block: 64px 56px; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 48px; align-items: start; }
-.kicker { font-family: var(--font-mono); font-size: 13px; color: var(--accent-text); margin: 0 0 16px; letter-spacing: .02em; }
-h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 4.6vw, 3.3rem); line-height: 1.12; margin: 0 0 20px; text-wrap: balance; }
-h1 mark { background: var(--accent); color: var(--accent-ink); padding: 0 .15em; border-radius: 4px; }
-.lead { font-size: 1.12rem; color: var(--muted); max-width: 56ch; margin: 0 0 28px; }
-.cta { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn { display: inline-block; padding: 10px 18px; border: 2px solid var(--ink); border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 15px; background: var(--bg); box-shadow: 3px 3px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
-.btn:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
-.btn.primary { background: var(--accent); color: var(--accent-ink); }
-.btn:focus-visible { outline-offset: 4px; }
+/* Portada */
+.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 56px 72px; }
+.kicker { margin: 0 0 18px; font-weight: 700; font-size: 15px; color: var(--accent-text); letter-spacing: .04em; text-transform: uppercase; }
+h1 { font-size: clamp(2.8rem, 7.4vw, 5rem); line-height: .98; letter-spacing: -.01em; margin-bottom: 24px; }
+h1 span { display: block; }
+h1 .hl { background: linear-gradient(transparent 62%, var(--hl) 62%); display: inline-block; }
+.lead { max-width: 46ch; margin: 0 0 28px; font-size: 1.15rem; }
+.lead + .lead { margin-top: -12px; color: var(--muted); font-size: 1rem; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-block; padding: 9px 18px; border: 2px solid var(--ink); border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 15px; background: transparent; transition: background .12s, color .12s; }
+.btn:hover { background: var(--ink); color: var(--bg); }
+.btn.primary { background: var(--accent); color: var(--fixed-ink); border-color: var(--fixed-ink); }
+.btn.primary:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 
-.panel { background: var(--surface); border: 2px solid var(--ink); border-radius: 10px; box-shadow: 6px 6px 0 var(--ink); padding: 20px; }
-.panel h2 { font-family: var(--font-mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
-.achievements { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 12px; }
-.achievements li { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; }
-.medal { width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; border: 2px solid var(--ink); }
-.medal .icon { width: 22px; height: 22px; }
-.achievements strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: 14px; line-height: 1.3; }
-.achievements span.sub { font-size: 14px; color: var(--muted); }
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; border-top: 1px dashed var(--line); padding-top: 18px; }
-.tile b { display: block; font-family: var(--font-display); font-size: 1.7rem; line-height: 1.1; }
-.tile span { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); line-height: 1.3; display: block; margin-top: 4px; }
+/* Sellos */
+.poster { position: relative; min-height: 540px; background: var(--blue); border: 2px solid var(--fixed-ink); overflow: hidden; }
+.poster::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 2px, transparent 2px 18px); }
+.stamp { position: absolute; margin: 0; filter: drop-shadow(0 2px 0 rgba(0,0,0,.25)); }
+.stamp svg { display: block; width: 100%; height: auto; }
+.stamp .bg { fill: var(--st); stroke: var(--fixed-ink); stroke-width: 3; }
+.stamp .ring { fill: none; stroke: var(--fixed-ink); stroke-width: 1.5; }
+.stamp text { fill: var(--fixed-ink); font-family: var(--body); font-weight: 700; }
+.stamp .big { font-family: var(--display); font-weight: 400; }
+.s1 { --st: var(--accent); width: 58%; left: 4%; top: 4%; transform: rotate(-8deg); }
+.s2 { --st: var(--sun); width: 44%; right: 4%; top: 36%; transform: rotate(7deg); }
+.s3 { --st: #f6f6f2; width: 40%; left: 12%; bottom: 3%; transform: rotate(-3deg); }
 
-/* Sections */
-section { padding-block: 64px; scroll-margin-top: 64px; }
-section + section { border-top: 1px solid var(--line); }
-h2.title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.1rem); margin: 0 0 10px; text-wrap: balance; }
-.section-intro { color: var(--muted); max-width: 62ch; margin: 0 0 40px; }
-h3 { font-family: var(--font-display); font-weight: 500; font-size: 1.25rem; line-height: 1.25; margin: 0 0 6px; }
-h4 { font-family: var(--font-display); font-weight: 500; font-size: 1rem; margin: 56px 0 16px; }
+/* Secciones */
+.block { padding-block: 72px; border-top: 2px solid var(--ink); scroll-margin-top: 56px; }
+.h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); line-height: 1.1; margin-bottom: 10px; }
+.h2 span { background: linear-gradient(transparent 60%, var(--hl) 60%); padding: 0 .08em; }
+.lede { margin: 0 0 40px; max-width: 60ch; color: var(--muted); }
 
-/* Projects */
-.projects { display: grid; gap: 48px; }
-.project { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; border-top: 2px solid var(--ink); padding-top: 20px; }
-.project:nth-child(even) .media { order: 2; }
-.stage { font-family: var(--font-mono); font-size: 12.5px; color: var(--accent-text); margin: 0 0 8px; letter-spacing: .04em; }
-.media { position: relative; align-self: start; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); display: grid; place-items: center; text-align: center; padding: 16px; font-family: var(--font-mono); font-size: 13px; color: var(--muted);
-  background:
-    linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 24px 24px,
-    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 24px 24px,
-    var(--surface); }
-.media span { background: var(--surface); padding: 4px 10px; border-radius: 4px; }
-.media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: var(--surface); }
-.meta { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
-.award { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: var(--accent-ink); font-family: var(--font-mono); font-weight: 500; font-size: 12.5px; line-height: 1.3; padding: 5px 12px 5px 9px; border-radius: 4px; margin: 0 0 14px; border: 2px solid var(--ink); }
-.project ul.points { margin: 14px 0 16px; padding-left: 18px; }
-.project ul.points li { margin-bottom: 5px; }
-.project .chips { margin-bottom: 18px; }
-
-code { font-family: var(--font-mono); font-size: .88em; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
-.chips li { font-family: var(--font-mono); font-size: 13px; border: 1px solid var(--ink); background: var(--surface); border-radius: 4px; padding: 2px 10px; }
-
-.links { display: flex; flex-wrap: wrap; gap: 8px; }
-.links a { font-family: var(--font-mono); font-size: 13px; border: 2px solid var(--ink); border-radius: 4px; padding: 2px 10px; text-decoration: none; font-weight: 500; background: var(--bg); }
-.links a:hover { background: var(--accent); color: var(--accent-ink); }
-.links .pending { font-family: var(--font-mono); font-size: 13px; border: 2px dashed var(--muted); border-radius: 4px; padding: 2px 10px; color: var(--muted); }
-
-/* Minor cards */
-.minor { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
-.card { background: var(--surface); border: 2px solid var(--ink); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 6px; }
-.card h3 { font-size: 1.02rem; margin: 0; }
-.card p { margin: 0; color: var(--muted); font-size: 15px; }
-.card .award { align-self: flex-start; margin: 0 0 4px; font-size: 12px; }
-.card .tag { font-family: var(--font-mono); font-size: 12px; color: var(--accent-text); }
-.card .links { margin-top: auto; padding-top: 10px; }
+/* Proyectos principales */
+.projects { display: grid; gap: 36px; }
+.project { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); background: var(--surface); border: 2px solid var(--ink); }
+.project:nth-child(even) .shot { order: 2; }
+.shot { position: relative; background: var(--c); color: var(--fixed-ink); min-height: 300px; display: grid; place-items: center; overflow: hidden; border-right: 2px solid var(--ink); }
+.project:nth-child(even) .shot { border-right: 0; border-left: 2px solid var(--ink); }
+.shot .ghost { font-family: var(--display); font-size: clamp(4.5rem, 12vw, 8.5rem); line-height: 1; opacity: .3; letter-spacing: -.02em; user-select: none; }
+.shot img { position: absolute; inset: 16px; width: calc(100% - 32px); height: calc(100% - 32px); object-fit: cover; border: 2px solid var(--fixed-ink); background: var(--c); }
+.shot video { position: absolute; inset: 16px; width: calc(100% - 32px); height: calc(100% - 32px); object-fit: cover; border: 2px solid var(--fixed-ink); background: #000; opacity: 0; transition: opacity .2s; }
+.shot.playing video { opacity: 1; }
+.shot.c-green img, .shot.c-green video { object-fit: contain; background: #000; }
+.shot.has-preview::after { content: "▶ Vista previa"; position: absolute; left: 28px; bottom: 28px; padding: 3px 10px; background: var(--fixed-ink); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .03em; transition: opacity .2s; pointer-events: none; }
+.shot.playing.has-preview::after { opacity: 0; }
+@media (hover: none) { .shot.has-preview::after { display: none; } }
+.c-blue { --c: var(--blue); color: #fff; }
+.c-red { --c: var(--accent); }
+.c-sun { --c: var(--sun); }
+.c-green { --c: var(--green); color: #fff; }
+.info { padding: 28px 30px 30px; }
+.info h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.1; margin-bottom: 6px; }
+.meta { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+.win { display: inline-block; margin: 0 0 14px; padding: 3px 12px; background: var(--sun); color: var(--fixed-ink); font-weight: 700; font-size: 14px; transform: rotate(-1.2deg); border: 2px solid var(--fixed-ink); }
+.info p.txt { margin: 0 0 12px; }
+.stack { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; font-weight: 700; }
+.links a { text-decoration: none; border-bottom: 3px solid var(--accent); }
+.links a:hover { background: var(--accent); color: var(--fixed-ink); }
+.links .pending { color: var(--muted); font-weight: 500; border-bottom: 2px dashed var(--line); }
 
 /* Google Play */
 .store { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
-.app { display: grid; grid-template-columns: 72px 1fr; gap: 16px; background: var(--surface); border: 2px solid var(--ink); border-radius: 8px; padding: 16px; }
-.app .icon-box { position: relative; width: 72px; height: 72px; border-radius: 16px; border: 2px solid var(--ink); overflow: hidden; background: var(--bg); }
-.app .icon-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.app h3 { font-size: 1rem; margin: 0 0 4px; }
+.app { display: grid; grid-template-columns: 68px 1fr; gap: 16px; padding: 18px; background: var(--surface); border: 2px solid var(--ink); }
+.icon { position: relative; width: 68px; height: 68px; border-radius: 15px; border: 2px solid var(--ink); background: var(--c); overflow: hidden; }
+.icon img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.app h3 { font-family: var(--body); font-weight: 700; font-size: 1.05rem; margin-bottom: 2px; letter-spacing: 0; }
 .app p { margin: 0; color: var(--muted); font-size: 15px; }
-.app .tag { font-family: var(--font-mono); font-size: 12px; color: var(--accent-text); margin-bottom: 2px; }
 .app .links { margin-top: 10px; }
 
-/* How I work */
-.work { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-.work > div { border-left: 4px solid var(--accent); padding: 2px 0 2px 18px; }
-.work h3 { font-size: 1.02rem; }
+/* Jams */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 6px; padding: 20px; background: var(--surface); border: 2px solid var(--ink); }
+.card .ev { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--accent-text); }
+.card h3 { font-size: 1.15rem; line-height: 1.2; }
+.card p.d { margin: 0; color: var(--muted); font-size: 15.5px; }
+.card .links { margin-top: auto; padding-top: 10px; }
+.card.hl { background: var(--sun); color: var(--fixed-ink); border-color: var(--fixed-ink); }
+.card.hl .ev, .card.hl p.d { color: #3a3300; }
+.card.hl .links a:hover { background: var(--fixed-ink); color: var(--sun); }
+.also { margin: 24px 0 0; color: var(--muted); font-size: 15.5px; }
+.also a { color: var(--ink); }
+
+/* Cómo trabajo */
+.work { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+.work > div { border-top: 4px solid var(--accent); padding-top: 14px; }
+.work h3 { font-size: 1.05rem; margin-bottom: 8px; }
 .work p { margin: 0; color: var(--muted); font-size: 15.5px; }
 
-/* Platforms + skills */
-.platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 44px; }
-.plat { background: var(--surface); border: 2px solid var(--ink); border-radius: 8px; padding: 18px; }
-.plat h3 { font-size: 1rem; }
-.plat p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
-.badge { display: inline-block; font-family: var(--font-mono); font-size: 12px; background: var(--accent); color: var(--accent-ink); border-radius: 4px; padding: 1px 8px; margin-top: 10px; }
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
-.skills h3 { font-family: var(--font-mono); font-weight: 500; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+/* Herramientas */
+.specs { margin: 0; border-top: 2px solid var(--ink); }
+.specs > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px 24px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.specs dt { font-family: var(--display); font-size: .95rem; }
+.specs dd { margin: 0; }
 
-/* About */
+/* Sobre mí */
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
-.entry { margin-bottom: 20px; }
-.entry p { margin: 4px 0 0; color: var(--muted); }
-.entry .when { font-family: var(--font-mono); font-size: 12.5px; color: var(--accent-text); }
+.entry { margin: 0 0 20px; }
+.entry b { display: block; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 2px; }
+.entry p { margin: 0; }
+.cols h3 { font-size: 1.15rem; margin-bottom: 18px; }
 
-/* Contact */
-.contact { display: grid; gap: 8px; font-family: var(--font-mono); font-size: 15px; }
-.contact a { text-underline-offset: 4px; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
-footer { padding-block: 32px; border-top: 2px solid var(--ink); color: var(--muted); font-size: 14px; font-family: var(--font-mono); }
+/* Contacto */
+.contact { background: var(--ink); color: var(--bg); border-top: 2px solid var(--ink); padding-block: 80px; scroll-margin-top: 56px; }
+.contact h2 { font-size: clamp(2.2rem, 6.5vw, 4.6rem); line-height: 1; margin-bottom: 22px; }
+.contact p { margin: 0 0 18px; max-width: 52ch; }
+.contact .mail { font-family: var(--display); font-size: clamp(1.15rem, 3.2vw, 1.9rem); word-break: break-all; text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.contact .mail:hover { color: var(--sun); }
+.contact .also-links { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 6px 24px; font-weight: 700; }
+.contact .also-links a { text-decoration-color: var(--sun); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.contact .also-links a:hover { color: var(--sun); }
+.contact a:focus-visible { outline-color: var(--sun); }
 
-@media (max-width: 800px) {
-  .hero { grid-template-columns: 1fr; padding-block: 40px 40px; gap: 32px; }
-  .project { grid-template-columns: 1fr; gap: 20px; }
-  .project:nth-child(even) .media { order: 0; }
-  section { padding-block: 48px; }
+footer { padding-block: 22px; font-size: 14px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+
+@media (max-width: 860px) {
+  .nav { position: static; }
+  .hero { grid-template-columns: 1fr; gap: 36px; padding-block: 40px 52px; }
+  .poster { min-height: 440px; }
+  .project { grid-template-columns: 1fr; }
+  .project:nth-child(even) .shot { order: 0; border-left: 0; }
+  .shot, .project:nth-child(even) .shot { border-right: 0; border-bottom: 2px solid var(--ink); min-height: 240px; }
+  .specs > div { grid-template-columns: 1fr; }
+  .block { padding-block: 52px; }
 }
-
-/* Extras */
-.skip { position: absolute; left: 8px; top: -60px; background: var(--accent); color: var(--accent-ink); padding: 8px 14px; border-radius: 6px; font-weight: 700; z-index: 20; }
-.skip:focus { top: 8px; }
-.nav a.link[aria-current="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
-button { font: inherit; color: inherit; cursor: pointer; }
-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.theme { font-family: var(--font-mono); font-size: 12.5px; background: var(--bg); border: 2px solid var(--ink); border-radius: 4px; padding: 2px 10px; }
-.theme:hover { background: var(--accent); color: var(--accent-ink); }
-.status { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 12.5px; background: var(--surface); border: 2px solid var(--ink); border-radius: 999px; padding: 4px 14px 4px 10px; margin: 0 0 18px; }
-.dot { width: 9px; height: 9px; border-radius: 50%; background: #2fbf71; box-shadow: 0 0 0 0 rgba(47, 191, 113, .6); animation: pulse 2.2s infinite; }
-@keyframes pulse { 70% { box-shadow: 0 0 0 8px rgba(47, 191, 113, 0); } 100% { box-shadow: 0 0 0 0 rgba(47, 191, 113, 0); } }
-@media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
-.filters button { font-family: var(--font-mono); font-size: 13px; background: var(--bg); border: 2px solid var(--ink); border-radius: 4px; padding: 3px 12px; }
-.filters button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-.card[hidden] { display: none; }
-.card, .app { transition: transform .12s, box-shadow .12s; }
-.card:hover, .app:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
-.copy { justify-self: start; font-family: var(--font-mono); font-size: 13px; background: var(--bg); border: 2px solid var(--ink); border-radius: 4px; padding: 3px 12px; }
-.copy:hover { background: var(--accent); color: var(--accent-ink); }
-.foot { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
-.foot a { text-underline-offset: 4px; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 </style>
+<script>
+/* Si falla la imagen local, prueba la de respaldo (data-fallback); si también falla, la quita. */
+function fb(i) {
+  var n = i.getAttribute('data-fallback');
+  if (n) { i.removeAttribute('data-fallback'); i.src = n; } else { i.remove(); }
+}
+</script>
 </head>
 <body>
-<a class="skip" href="#proyectos">Saltar al contenido</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="trophy" viewBox="0 0 24 24">
-    <path d="M7 3h10v4a5 5 0 0 1-10 0V3zM7 5H4v1a3 3 0 0 0 3 3M17 5h3v1a3 3 0 0 1-3 3M12 12v4M9 21h6M10 16h4v5h-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </symbol>
-</svg>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#inicio">JAVIER TIRADO</a>
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">JT</span>Javier Tirado</a>
     <nav aria-label="Principal">
       <ul>
-        <li><a class="link" href="#proyectos">Proyectos</a></li>
-        <li><a class="link" href="#como-trabajo">Cómo trabajo</a></li>
-        <li><a class="link" href="#plataformas">Plataformas</a></li>
-        <li><a class="link" href="#sobre-mi">Sobre mí</a></li>
-        <li><a class="link" href="#contacto">Contacto</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#jams">Jams y otros</a></li>
+        <li><a href="#como-trabajo">Cómo trabajo</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
-    <button class="theme" id="theme" type="button">Modo oscuro</button>
   </div>
 </header>
 
-<main id="inicio">
-  <div class="hero-wrap">
-    <div class="wrap hero">
-      <div>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Disponible: beca o puesto junior</p>
-        <p class="kicker">Unity Developer &amp; Gameplay Programmer · 5º curso, UCM</p>
-        <h1>Programo juegos que se sienten <mark>bien</mark> y suenan mejor.</h1>
-        <p class="lead">Soy Javier Tirado Ríos y estudio Desarrollo de Videojuegos en la UCM. Hago gameplay y sistemas en Unity (C#) y C++, con especial cariño por el audio con FMOD. Feather Rise fue nominado al Premio Innovación en Gamepolis 2023. Busco mi primera oportunidad como junior o becario.</p>
-        <div class="cta">
-          <a class="btn primary" href="#proyectos">Ver proyectos</a>
-          <a class="btn" href="https://github.com/Vivu24">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/javier-tirado-rios-4546533ab/">LinkedIn</a>
-          <a class="btn" href="https://vivu.itch.io/">itch.io</a>
-        </div>
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Programador de gameplay y sistemas</p>
+      <h1><span>Javier</span><span class="hl">Tirado</span><span>Ríos</span></h1>
+      <p class="lead">Trabajo con Unity (C#) y C++, y me importa mucho el audio. Estudio Desarrollo de Videojuegos en la UCM, estoy en quinto, y busco mi primera beca o puesto junior.</p>
+      <p class="lead">Feather Rise, uno de mis juegos, fue nominado al Premio Innovación en Gamepolis 2023.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="https://github.com/Vivu24">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/javier-tirado-rios-4546533ab/">LinkedIn</a>
+        <a class="btn" href="https://vivu.itch.io/">itch.io</a>
       </div>
-      <aside class="panel" aria-label="Logros">
-        <h2>Logros desbloqueados</h2>
-        <ul class="achievements">
-          <li>
-            <span class="medal"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg></span>
-            <div><strong>Nominado al Premio Innovación</strong><span class="sub">Feather Rise · GameInvest, Gamepolis 2023 · evento nacional</span></div>
-          </li>
-          <li>
-            <span class="medal"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg></span>
-            <div><strong>Mejor idea con la temática</strong><span class="sub">Candela Bros · Global Game Jam 2026</span></div>
-          </li>
-          <li>
-            <span class="medal"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg></span>
-            <div><strong>Segundo mejor juego</strong><span class="sub">Venenis Doctrina · ConJamOn 2023</span></div>
-          </li>
-        </ul>
-        <div class="tiles">
-          <div class="tile"><b>5º</b><span>curso en la UCM</span></div>
-          <div class="tile"><b>12</b><span>personas en el mayor equipo</span></div>
-          <div class="tile"><b>4</b><span>plataformas: PC, Android, PS5, VR</span></div>
-        </div>
-      </aside>
+    </div>
+
+    <div class="poster" aria-label="Premios y nominaciones">
+      <figure class="stamp s1">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Nominado al Premio Innovación, Gamepolis 2023, evento nacional. Feather Rise.">
+          <defs><path id="p1" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <circle class="bg" cx="100" cy="100" r="96"/>
+          <circle class="ring" cx="100" cy="100" r="62"/>
+          <text font-size="12.5"><textPath href="#p1" textLength="478" lengthAdjust="spacing">NOMINADO · PREMIO INNOVACIÓN · GAMEPOLIS · NACIONAL ·</textPath></text>
+          <text class="big" x="100" y="106" text-anchor="middle" font-size="34">2023</text>
+          <text x="100" y="126" text-anchor="middle" font-size="10" letter-spacing="1.2">FEATHER RISE</text>
+        </svg>
+      </figure>
+      <figure class="stamp s2">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Mejor idea con la temática, Global Game Jam 2026. Candela Bros.">
+          <defs><path id="p2" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <circle class="bg" cx="100" cy="100" r="96"/>
+          <circle class="ring" cx="100" cy="100" r="62"/>
+          <text font-size="12.5"><textPath href="#p2" textLength="478" lengthAdjust="spacing">MEJOR IDEA CON LA TEMÁTICA · GLOBAL GAME JAM ·</textPath></text>
+          <text class="big" x="100" y="106" text-anchor="middle" font-size="34">2026</text>
+          <text x="100" y="126" text-anchor="middle" font-size="10" letter-spacing="1.2">CANDELA BROS</text>
+        </svg>
+      </figure>
+      <figure class="stamp s3">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Segundo mejor juego, ConJamOn 2023. Venenis Doctrina.">
+          <defs><path id="p3" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <circle class="bg" cx="100" cy="100" r="96"/>
+          <circle class="ring" cx="100" cy="100" r="62"/>
+          <text font-size="12.5"><textPath href="#p3" textLength="478" lengthAdjust="spacing">SEGUNDO MEJOR JUEGO · CONJAMON · VENENIS DOCTRINA ·</textPath></text>
+          <text class="big" x="100" y="108" text-anchor="middle" font-size="34">2º</text>
+          <text x="100" y="126" text-anchor="middle" font-size="10" letter-spacing="1.2">2023</text>
+        </svg>
+      </figure>
     </div>
   </div>
 
-  <section id="proyectos">
+  <section class="block" id="proyectos">
     <div class="wrap">
-      <h2 class="title">Proyectos</h2>
-      <p class="section-intro">Cuatro proyectos principales con equipos de hasta 12 personas, tres juegos publicados en Google Play, más jams, prototipos, realidad virtual y aumentada, y un juego multiplataforma en desarrollo.</p>
+      <h2 class="h2"><span>Proyectos</span></h2>
+      <p class="lede">Cuatro proyectos principales, con equipos de hasta 12 personas.</p>
 
       <div class="projects">
 
         <article class="project">
-          <div class="media" role="img" aria-label="Captura de Feather Rise">
-            <span>Captura de Feather Rise</span>
-            <img src="https://img.itch.zone/aW1nLzEyMDc2NjUyLmpwZw==/original/YrQ1hF.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <div class="shot c-blue">
+            <span class="ghost" aria-hidden="true">01</span>
+            <img src="media/feather-rise/poster.jpg" data-fallback="https://img.itch.zone/aW1nLzEyMDc2NjUyLmpwZw==/original/YrQ1hF.jpg" alt="Captura de Feather Rise" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/feather-rise/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
           </div>
-          <div>
-            <p class="stage">FASE 01 / 04</p>
-            <p class="award"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg>Nominado al Premio Innovación · GameInvest, Gamepolis 2023</p>
+          <div class="info">
             <h3>Feather Rise</h3>
             <p class="meta">Equipo de 5 · Programación de gameplay</p>
-            <ul class="points">
-              <li>Plataformas 2D por un bosque de obstáculos y puzles, con un jefe final. Cuatro zonas en tres niveles.</li>
-              <li>Mecánicas principales: movimiento, salto, dash, físicas, control del personaje y lanzamiento de plumas para escalar.</li>
-              <li>Trabajo directo con el equipo de arte para integrar y ajustar assets.</li>
-            </ul>
-            <ul class="chips"><li>Unity</li><li>C#</li><li>Físicas</li><li>Plataformas 2D</li></ul>
+            <p class="win">Nominado al Premio Innovación · Gamepolis 2023</p>
+            <p class="txt">Plataformas 2D por un bosque de obstáculos y puzles, con un jefe final. Programé las mecánicas principales: movimiento, físicas y control del personaje, y trabajé con el equipo de arte para integrar los assets.</p>
+            <p class="stack">Unity, C#</p>
             <div class="links">
               <a href="https://vivu.itch.io/feather-rise">Ver en itch.io</a>
               <a href="https://www.youtube.com/watch?v=xwwvh1qkrQk">Ver vídeo</a>
@@ -300,22 +308,17 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; bo
         </article>
 
         <article class="project">
-          <div class="media" role="img" aria-label="Captura de Candela Bros">
-            <span>Captura de Candela Bros</span>
-            <img src="https://img.itch.zone/aW1nLzI1MzIyNzU2LnBuZw==/original/pVAU%2B7.png" alt="" loading="lazy" onerror="this.remove()">
+          <div class="shot c-red">
+            <span class="ghost" aria-hidden="true">02</span>
+            <img src="media/candela-bros/poster.jpg" data-fallback="https://img.itch.zone/aW1nLzI1MzIyNzU2LnBuZw==/original/pVAU%2B7.png" alt="Captura de Candela Bros" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/candela-bros/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
           </div>
-          <div>
-            <p class="stage">FASE 02 / 04</p>
-            <p class="award"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg>Mejor idea con la temática · Global Game Jam 2026</p>
+          <div class="info">
             <h3>Candela Bros</h3>
-            <p class="meta">Equipo de 12 · Programación de audio y gameplay</p>
-            <ul class="points">
-              <li>Aventura de puzles cooperativos para 2 jugadores: dos velas perdidas que buscan el camino a casa.</li>
-              <li>Diseño e implementación completa del sistema de audio y del disparo de eventos con FMOD.</li>
-              <li>Coordinación técnica y gestión de repositorios en un equipo multidisciplinar de 12 personas.</li>
-              <li>Hecho entero durante la jam: sonido, arte, programación y efectos.</li>
-            </ul>
-            <ul class="chips"><li>Unity</li><li>C#</li><li>FMOD</li><li>Git</li><li>Cooperativo</li></ul>
+            <p class="meta">Equipo de 12 · Audio, gameplay y repositorio</p>
+            <p class="win">Mejor idea con la temática · Global Game Jam 2026</p>
+            <p class="txt">Aventura cooperativa de puzles para dos jugadores: dos velas perdidas buscan el camino a casa. Hecha entera durante la jam. Programé las mecánicas de puzles, implementé el sistema de audio y el disparo de eventos con FMOD, y coordiné el repositorio.</p>
+            <p class="stack">Unity, C#, FMOD, Git</p>
             <div class="links">
               <a href="https://jesuggc.itch.io/candela-bros">Ver en itch.io</a>
               <a href="https://www.youtube.com/watch?v=V83eXLGw_OQ">Ver vídeo</a>
@@ -324,22 +327,19 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; bo
         </article>
 
         <article class="project">
-          <div class="media" role="img" aria-label="Espacio reservado para una captura del motor">
-            <span>Aquí va una captura o vídeo del motor</span>
-            <!-- TODO: <img src="media/andyengine.png" alt="Editor del motor AndyEngine"> -->
+          <div class="shot c-sun">
+            <span class="ghost" aria-hidden="true">ECS</span>
+            <!-- Cuando haya contenido: media/andyengine/poster.jpg y media/andyengine/preview.mp4 -->
+            <img src="media/andyengine/poster.jpg" alt="Captura de AndyEngine" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/andyengine/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
           </div>
-          <div>
-            <p class="stage">FASE 03 / 04</p>
-            <h3>AndyEngine, motor propio</h3>
-            <p class="meta">Arquitectura y sistemas · Motor nativo en C++</p>
-            <ul class="points">
-              <li>Motor nativo desde cero con arquitectura Entidad-Componente (ECS).</li>
-              <li>Integración de Ogre3D, PhysX y FMOD.</li>
-              <li>Scripting en Lua y documentación técnica con Doxygen.</li>
-            </ul>
-            <ul class="chips"><li>C++</li><li>OpenGL</li><li>Ogre3D</li><li>PhysX</li><li>FMOD</li><li>Lua</li></ul>
+          <div class="info">
+            <h3>AndyEngine</h3>
+            <p class="meta">Motor de juego propio</p>
+            <p class="txt">Motor nativo en C++ hecho desde cero, con arquitectura Entidad-Componente. Integra Ogre3D, PhysX y FMOD, con scripting en Lua y documentación con Doxygen.</p>
+            <p class="stack">C++, OpenGL, Ogre3D, PhysX, FMOD, Lua</p>
             <div class="links">
-              <!-- TODO: el repo de la organización da 404 sin sesión; si lo haces público, enlázalo aquí: https://github.com/Proyecto3-FDI-UCM/2425-Grupo01-AndyEngine -->
+              <!-- TODO: el repo de la organización da 404 sin sesión; si lo haces público, enlázalo: https://github.com/Proyecto3-FDI-UCM/2425-Grupo01-AndyEngine -->
               <span class="pending">Código (pendiente)</span>
               <span class="pending">Vídeo (pendiente)</span>
             </div>
@@ -347,21 +347,17 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; bo
         </article>
 
         <article class="project">
-          <div class="media" role="img" aria-label="Espacio reservado para una captura de Andy Validator">
-            <span>Aquí va una captura de Andy Validator</span>
-            <!-- TODO: <img src="media/andy-validator.png" alt="Ventana de Andy Validator mostrando los resultados de un modelo"> -->
+          <div class="shot c-green">
+            <span class="ghost" aria-hidden="true">FBX</span>
+            <!-- Cuando haya contenido: media/andy-validator/poster.jpg y media/andy-validator/preview.mp4 -->
+            <img src="media/andy-validator/poster.jpg" alt="Captura de Andy Validator" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/andy-validator/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
           </div>
-          <div>
-            <p class="stage">FASE 04 / 04</p>
+          <div class="info">
             <h3>Andy Validator</h3>
-            <p class="meta">Herramienta para artistas · C++ · 2026 · Participé en todo el desarrollo</p>
-            <ul class="points">
-              <li>Valida modelos 3D en formato FBX y dice a los artistas, regla por regla, si el modelo está bien o mal.</li>
-              <li>Reglas configurables con un archivo <code>validator.cfg</code>: límite de polígonos, nomenclatura, tolerancia de densidad de texel y modo Unreal.</li>
-              <li>Visualizador propio en OpenGL con interfaz Dear ImGui para ver el modelo y sus resultados.</li>
-              <li>Arquitectura extensible: cada validación es una clase que hereda de una base común, y se ejecutan en un hilo secundario.</li>
-            </ul>
-            <ul class="chips"><li>C++</li><li>FBX SDK</li><li>OpenGL</li><li>GLFW</li><li>Dear ImGui</li><li>GLM</li></ul>
+            <p class="meta">Herramienta para artistas · 2026 · Participé en todo el desarrollo</p>
+            <p class="txt">Valida modelos 3D en FBX y dice a los artistas, regla por regla, si el modelo está bien o mal. Los límites (polígonos, nomenclatura, densidad de texel) se configuran en un archivo. Tiene su propio visualizador en OpenGL.</p>
+            <p class="stack">C++, FBX SDK, OpenGL, Dear ImGui</p>
             <div class="links">
               <a href="https://github.com/itsJ1mbo/Andy-Validator">Ver código</a>
               <a href="https://github.com/itsJ1mbo/Andy-Validator/releases">Ver releases</a>
@@ -369,317 +365,225 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; bo
           </div>
         </article>
       </div>
+    </div>
+  </section>
 
-      <h4>Publicados en Google Play</h4>
+  <section class="block" id="google-play">
+    <div class="wrap">
+      <h2 class="h2"><span>Publicados en Google Play</span></h2>
+      <p class="lede">Tres juegos para Android, con Google Play Console y Google Play Games Services.</p>
       <div class="store">
         <div class="app">
-          <div class="icon-box"><img src="https://play-lh.googleusercontent.com/VfWnMdbEEj3i6CkAu7C7nDa81aYoPR7fRITOXf2OjI86ayiWAOHRfTvngNUZKnLawcEGtl1k9iCKHAcV0yoo=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="icon c-sun"><img src="https://play-lh.googleusercontent.com/VfWnMdbEEj3i6CkAu7C7nDa81aYoPR7fRITOXf2OjI86ayiWAOHRfTvngNUZKnLawcEGtl1k9iCKHAcV0yoo=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
           <div>
-            <p class="tag">Android · Simulación · Idle</p>
             <h3>Counting Sheep: Idle Tycoon</h3>
-            <p>Juego de agricultura idle: cría ovejas, produce lana y gana billones. Se juega sin conexión.</p>
-            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.Vivu.ProyectoOveja&hl=es">Ver en Google Play</a></div>
+            <p>Juego idle de granja: cría ovejas y produce lana. Se juega sin conexión.</p>
+            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.Vivu.ProyectoOveja&amp;hl=es">Ver en Google Play</a></div>
           </div>
         </div>
         <div class="app">
-          <div class="icon-box"><img src="https://play-lh.googleusercontent.com/9d1oqRM0IZ1Cg2l2PB5i2aobLPSjgx8ioU6bQs1yJIw0YlQ7EMpVhFPhfu1VKxi139YhjBWKzzK_ShQFHnQZWyk=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="icon c-blue"><img src="https://play-lh.googleusercontent.com/9d1oqRM0IZ1Cg2l2PB5i2aobLPSjgx8ioU6bQs1yJIw0YlQ7EMpVhFPhfu1VKxi139YhjBWKzzK_ShQFHnQZWyk=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
           <div>
-            <p class="tag">Android · Carreras · Arcade</p>
             <h3>Neon Horizon</h3>
-            <p>Arcade de velocidad extrema en un mundo neón: esquiva obstáculos con control táctil o giroscopio.</p>
-            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.vivugames.neonhorizon&hl=es">Ver en Google Play</a></div>
+            <p>Arcade de velocidad en un mundo neón, con control táctil o giroscopio.</p>
+            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.vivugames.neonhorizon&amp;hl=es">Ver en Google Play</a></div>
           </div>
         </div>
         <div class="app">
-          <div class="icon-box"><img src="https://play-lh.googleusercontent.com/qbWMQ-hEfWVptQX1WnZckGizA5odnGoloLIqAs1ai6mv0BLAbtNzMZ1lN-as054vMABXzlObenuugrwnLw9ArgM=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="icon c-red"><img src="https://play-lh.googleusercontent.com/qbWMQ-hEfWVptQX1WnZckGizA5odnGoloLIqAs1ai6mv0BLAbtNzMZ1lN-as054vMABXzlObenuugrwnLw9ArgM=s0-br30" alt="" loading="lazy" onerror="this.remove()"></div>
           <div>
-            <p class="tag">Android · Simulación · Clicker</p>
             <h3>Planet Destroyer Clicker</h3>
-            <p>Destruye planetas capa por capa y mejora tu poder en este juego de clics.</p>
-            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.Vivu.PlanetDestroyerClicker&hl=es">Ver en Google Play</a></div>
+            <p>Destruye planetas capa por capa y mejora tu poder.</p>
+            <div class="links"><a href="https://play.google.com/store/apps/details?id=com.Vivu.PlanetDestroyerClicker&amp;hl=es">Ver en Google Play</a></div>
           </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <h4>Jams, prototipos y experiencias</h4>
-      <div class="filters" role="group" aria-label="Filtrar jams y prototipos">
-        <button type="button" data-filter="all" aria-pressed="true">Todos</button>
-        <button type="button" data-filter="jam" aria-pressed="false">Game jams</button>
-        <button type="button" data-filter="movil xr" aria-pressed="false">Móvil, VR y AR</button>
-        <button type="button" data-filter="otros" aria-pressed="false">Clase y personales</button>
-      </div>
-      <div class="minor">
-        <div class="card" data-cat="jam">
-          <p class="award"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg>Segundo mejor juego · ConJamOn 2023</p>
-          <p class="tag">ConJamOn 2023 · Unity · 3D</p>
+  <section class="block" id="jams">
+    <div class="wrap">
+      <h2 class="h2"><span>Jams y otros proyectos</span></h2>
+      <p class="lede">Juegos de jam, prototipos, trabajos de clase y mis primeros proyectos.</p>
+      <div class="cards">
+        <div class="card hl">
+          <p class="ev">ConJamOn 2023 · Unity · 3D</p>
           <h3>Venenis Doctrina</h3>
-          <p>Eres el peor boticario del pueblo, y el único. Mezcla pigmentos de slimes para preparar pociones.</p>
+          <p class="d"><b>Segundo mejor juego.</b> Eres el peor boticario del pueblo y el único: mezcla pigmentos de slimes para hacer pociones.</p>
           <div class="links"><a href="https://vivu.itch.io/venenis-doctrina">Ver en itch.io</a><a href="https://www.youtube.com/watch?v=TM1O-h14bwI">Ver vídeo</a></div>
         </div>
-        <div class="card" data-cat="otros">
-          <p class="tag">Equipo de 10 · C++ · SDL</p>
+        <div class="card">
+          <p class="ev">Equipo de 10 · C++ · SDL</p>
           <h3>H Defense</h3>
-          <p>Tower defense nativo en C++ con oleadas y pathfinding, donde programé la IA.</p>
+          <p class="d">Tower defense nativo en C++ con oleadas y pathfinding. Programé la IA.</p>
           <div class="links"><a href="https://vivu.itch.io/h-defense">Ver en itch.io</a><a href="https://github.com/UCM-FDI-DISIA/NineandoCorp">Ver código</a><a href="https://www.youtube.com/watch?v=04hXuQTI8-U">Ver vídeo</a></div>
         </div>
-        <div class="card" data-cat="jam">
-          <p class="tag">Global Game Jam 2025 · Unity</p>
+        <div class="card">
+          <p class="ev">Global Game Jam 2025 · Unity</p>
           <h3>TechnoPoopy</h3>
-          <p>Shooter de supervivencia en primera persona con mejoras que se compran durante la partida. Luces, música y mucha mierda.</p>
+          <p class="d">Shooter de supervivencia en primera persona con mejoras que se compran durante la partida.</p>
           <div class="links"><a href="https://danzhu26.itch.io/techno-poopy">Ver en itch.io</a><a href="https://www.youtube.com/watch?v=GVhUYgUWMfY">Ver vídeo</a></div>
         </div>
-        <div class="card" data-cat="jam">
-          <p class="tag">Global Game Jam 2024 · Unity</p>
+        <div class="card">
+          <p class="ev">Global Game Jam 2024 · Unity</p>
           <h3>Make Me Act</h3>
-          <p>Party game para hasta cuatro amigos: recrear una obra de teatro intentando no olvidar el guion.</p>
+          <p class="d">Party game para hasta cuatro amigos: recrear una obra de teatro sin olvidar el guion.</p>
           <div class="links"><a href="https://vivu.itch.io/make-me-act">Ver en itch.io</a></div>
         </div>
-        <div class="card" data-cat="jam">
-          <p class="tag">ConJamOn 2024 · 3D</p>
+        <div class="card">
+          <p class="ev">ConJamOn 2024 · 3D</p>
           <h3>Vodka Krasnaya</h3>
-          <p>RTS en 3D ambientado en tierras soviéticas.</p>
+          <p class="d">RTS en 3D ambientado en tierras soviéticas.</p>
           <div class="links"><a href="https://rayian.itch.io/vodkakrasnaya">Ver en itch.io</a></div>
         </div>
-        <div class="card" data-cat="jam">
-          <p class="tag">ConJamOn 2025</p>
+        <div class="card">
+          <p class="ev">ConJamOn 2025</p>
           <h3>Ikebana</h3>
-          <p>Simulador de herboristería.</p>
+          <p class="d">Simulador de herboristería.</p>
           <div class="links"><a href="https://m00nhun7r3ss.itch.io/ikebana">Ver en itch.io</a></div>
         </div>
-        <div class="card" data-cat="jam">
-          <p class="tag">MálagaJam Weekend 18</p>
+        <div class="card">
+          <p class="ev">MálagaJam Weekend 18</p>
           <h3>AliEstrés</h3>
-          <p>Simulación de oficina: organizar latas bajo la mirada de un jefe peculiar y una plaga de moscas.</p>
+          <p class="d">Simulación de oficina: organizar latas bajo la mirada de un jefe peculiar.</p>
           <div class="links"><a href="https://dahyuui.itch.io/aliestres">Ver en itch.io</a><a href="https://www.youtube.com/watch?v=xd2qYaILbU4">Ver vídeo</a></div>
         </div>
-        <div class="card" data-cat="xr">
-          <p class="tag">Realidad virtual · Unity · Meta Quest 2</p>
+        <div class="card">
+          <p class="ev">Realidad virtual · Unity · Meta Quest 2</p>
           <h3>Bolera virtual</h3>
-          <p>Bolera en realidad virtual desarrollada en Unity para Meta Quest 2.</p>
-          <!-- TODO: vídeo y enlace si los hay -->
+          <p class="d">Bolera en realidad virtual para Meta Quest 2.</p>
+          <!-- TODO: vídeo o enlace si los hay -->
         </div>
-        <div class="card" data-cat="xr">
-          <p class="tag">Realidad aumentada · Android · Unity</p>
+        <div class="card">
+          <p class="ev">Realidad aumentada · Android · Vuforia</p>
           <h3>Take care of Slotty</h3>
-          <p>Mascota virtual en realidad aumentada con Vuforia, proyecto de una asignatura.</p>
+          <p class="d">Mascota virtual en realidad aumentada, proyecto de una asignatura.</p>
           <div class="links"><a href="https://okoli.itch.io/take-care-of-slotty">Ver en itch.io</a></div>
         </div>
-        <div class="card" data-cat="movil">
-          <p class="tag">En desarrollo · Android Studio · Java y Kotlin</p>
+        <div class="card">
+          <p class="ev">En desarrollo · Android Studio · Java y Kotlin</p>
           <h3>Ale Joyride</h3>
-          <p>Juego estilo jetpack para móvil y ordenador, desarrollado con Android Studio, Java y Kotlin.</p>
-          <!-- TODO: añade vídeo y enlace cuando esté terminado -->
+          <p class="d">Juego estilo jetpack para móvil y ordenador.</p>
+          <!-- TODO: vídeo y enlace cuando esté terminado -->
         </div>
-        <div class="card" data-cat="otros">
-          <p class="tag">Primer proyecto serio · RPG Maker · 2022</p>
+        <div class="card">
+          <p class="ev">Primer proyecto serio · RPG Maker · 2022</p>
           <h3>Clichéa</h3>
-          <p>Aventura RPG de fantasía: recupera un territorio arrasado por fuerzas malignas con combate, aliados y exploración.</p>
+          <p class="d">Aventura de fantasía con combate, aliados y exploración.</p>
           <div class="links"><a href="https://vivu.itch.io/clichea">Ver en itch.io</a><a href="https://www.youtube.com/watch?v=TrAyYzb1NEo">Ver vídeo</a></div>
         </div>
       </div>
-
-      <h4>Más en itch.io</h4>
-      <div class="links">
-        <a href="https://vivu.itch.io/andys-museum">Andy's Museum</a>
-        <a href="https://vivu.itch.io/vivucards">VivuCards</a>
-        <a href="https://vivu.itch.io/andy-eats">Andy Eats</a>
-        <a href="https://vivu.itch.io/take-a-break">Take a Break</a>
-        <a href="https://vivu.itch.io/vivutroll">VivuTroll</a>
-        <a href="https://vivu.itch.io/esquiva-los-postes">Esquiva los Postes</a>
-        <a href="https://vivu.itch.io/">Ver todos</a>
-      </div>
+      <p class="also">También en itch.io: <a href="https://vivu.itch.io/andys-museum">Andy's Museum</a>, <a href="https://vivu.itch.io/vivucards">VivuCards</a>, <a href="https://vivu.itch.io/andy-eats">Andy Eats</a>, <a href="https://vivu.itch.io/take-a-break">Take a Break</a>, <a href="https://vivu.itch.io/vivutroll">VivuTroll</a>, <a href="https://vivu.itch.io/esquiva-los-postes">Esquiva los Postes</a> y <a href="https://vivu.itch.io/">todos los demás</a>.</p>
     </div>
   </section>
 
-  <section id="como-trabajo">
+  <section class="block" id="como-trabajo">
     <div class="wrap">
-      <h2 class="title">Cómo trabajo</h2>
-      <p class="section-intro">Lo que hay detrás de los proyectos: equipos, audio, herramientas y plataformas.</p>
+      <h2 class="h2"><span>Cómo trabajo</span></h2>
+      <p class="lede">Lo que hay detrás de los proyectos.</p>
       <div class="work">
         <div>
-          <h3>Equipos grandes</h3>
-          <p>Equipos de 5 a 12 personas con metodologías ágiles y control de versiones (Git y SVN). En Candela Bros me encargué de la coordinación técnica y de los repositorios.</p>
+          <h3>En equipo</h3>
+          <p>Equipos de 5 a 12 personas con Git y SVN. En Candela Bros me encargué de la coordinación técnica y de los repositorios.</p>
         </div>
         <div>
-          <h3>Audio desde el diseño</h3>
-          <p>Formación musical en piano y audio con FMOD pensado desde el principio: eventos, mezcla y disparo desde el gameplay.</p>
+          <h3>Con oído</h3>
+          <p>Estudié piano en el conservatorio y llevo el audio desde el diseño: eventos, mezcla y disparo desde el gameplay con FMOD.</p>
         </div>
         <div>
-          <h3>La IA como herramienta</h3>
-          <p>Estoy acostumbrado a trabajar con IA (Claude y ChatGPT) y al día de cómo está cambiando la industria. La uso para prototipar, depurar y aprender más rápido, siempre con criterio propio sobre lo que entra en el proyecto.</p>
+          <h3>Con IA</h3>
+          <p>Estoy acostumbrado a trabajar con IA (Claude y ChatGPT) para prototipar, depurar y aprender, y decido yo qué entra en el proyecto.</p>
         </div>
         <div>
           <h3>De PC a consola</h3>
-          <p>Unity y C++ en PC, Android, VR con Quest 2 y el kit de desarrollo de PS5, entendiendo cómo funciona la consola a bajo nivel.</p>
+          <p>Unity y C++ en PC, Android, VR con Meta Quest 2 y el kit de desarrollo de PS5, entendiendo cómo funciona la consola a bajo nivel.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="plataformas">
+  <section class="block" id="herramientas">
     <div class="wrap">
-      <h2 class="title">Plataformas y herramientas</h2>
-      <p class="section-intro">Además del PC, trabajo en móvil, realidad virtual y consola.</p>
-
-      <div class="platforms">
-        <div class="plat"><h3>PC</h3><p>Unity y motor propio en C++.</p></div>
-        <div class="plat"><h3>Móvil</h3><p>Tres juegos publicados en Google Play y Ale Joyride en desarrollo, con Android Studio, Java y Kotlin. También realidad aumentada en Android con Unity.</p><span class="badge">En desarrollo</span></div>
-        <div class="plat"><h3>Consola</h3><p>He aprendido a usar el kit de desarrollo de PS5 y cómo funciona la consola a bajo nivel.</p><span class="badge">Nuevo</span></div>
-        <div class="plat"><h3>Realidad virtual y aumentada</h3><p>Bolera virtual en Unity para Meta Quest 2 y mascota en realidad aumentada con Vuforia.</p></div>
-      </div>
-
-      <div class="skills">
-        <div>
-          <h3>Lenguajes</h3>
-          <ul class="chips"><li>C#</li><li>C++</li><li>C</li><li>Java</li><li>Kotlin</li><li>Python</li><li>Lua</li><li>JavaScript</li><li>HTML / CSS</li><li>Bash</li><li>PowerShell</li><li>Blueprints</li></ul>
-        </div>
-        <div>
-          <h3>Motores y librerías</h3>
-          <ul class="chips"><li>Unity</li><li>Unreal Engine</li><li>RPG Maker</li><li>Clickteam Fusion</li><li>Phaser</li><li>SDL</li><li>Ogre3D</li><li>OpenGL</li><li>PhysX</li><li>FBX SDK</li><li>GLFW</li><li>Dear ImGui</li></ul>
-        </div>
-        <div>
-          <h3>Móvil y publicación</h3>
-          <ul class="chips"><li>Android Studio</li><li>Google Play Console</li><li>Google Play Games Services</li></ul>
-        </div>
-        <div>
-          <h3>Realidad virtual, aumentada y consola</h3>
-          <ul class="chips"><li>Meta Quest</li><li>Vuforia</li><li>Kit de desarrollo PS5</li></ul>
-        </div>
-        <div>
-          <h3>Audio</h3>
-          <ul class="chips"><li>FMOD</li><li>Audacity</li><li>Reaper</li><li>MuseScore</li></ul>
-        </div>
-        <div>
-          <h3>Arte y diseño</h3>
-          <ul class="chips"><li>Blender</li><li>Krita</li><li>GIMP</li><li>Mixamo</li><li>Figma</li></ul>
-        </div>
-        <div>
-          <h3>Equipo y control de versiones</h3>
-          <ul class="chips"><li>Git</li><li>GitHub</li><li>SVN</li><li>Trello</li><li>Discord</li></ul>
-        </div>
-        <div>
-          <h3>Código y documentación</h3>
-          <ul class="chips"><li>Visual Studio</li><li>Visual Studio Code</li><li>Doxygen</li><li>Markdown</li></ul>
-        </div>
-        <div>
-          <h3>Publicación</h3>
-          <ul class="chips"><li>itch.io</li><li>WebGL</li><li>GitHub Pages</li></ul>
-        </div>
-        <div>
-          <h3>IA</h3>
-          <ul class="chips"><li>Claude</li><li>ChatGPT</li></ul>
-        </div>
-      </div>
+      <h2 class="h2"><span>Herramientas</span></h2>
+      <p class="lede">Lo que uso, por categorías.</p>
+      <dl class="specs">
+        <div><dt>Lenguajes</dt><dd>C#, C++, C, Java, Kotlin, Python, Lua, JavaScript, HTML y CSS, Bash, PowerShell, Blueprints</dd></div>
+        <div><dt>Motores y librerías</dt><dd>Unity, Unreal Engine, RPG Maker, Clickteam Fusion, Phaser, SDL, Ogre3D, OpenGL, PhysX, FBX SDK, GLFW, Dear ImGui</dd></div>
+        <div><dt>Móvil, VR y consola</dt><dd>Android Studio, Google Play Console, Google Play Games Services, Meta Quest, Vuforia, kit de desarrollo de PS5</dd></div>
+        <div><dt>Audio</dt><dd>FMOD, Audacity, Reaper, MuseScore</dd></div>
+        <div><dt>Arte y diseño</dt><dd>Blender, Krita, GIMP, Mixamo, Figma</dd></div>
+        <div><dt>Equipo</dt><dd>Git, GitHub, SVN, Trello, Discord</dd></div>
+        <div><dt>Código y documentación</dt><dd>Visual Studio, Visual Studio Code, Doxygen, Markdown</dd></div>
+        <div><dt>Publicación</dt><dd>itch.io, WebGL, GitHub Pages</dd></div>
+        <div><dt>IA</dt><dd>Claude, ChatGPT</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="sobre-mi">
+  <section class="block" id="sobre-mi">
     <div class="wrap">
-      <h2 class="title">Sobre mí</h2>
-      <p class="section-intro">Programación, equipos grandes y una base musical que se nota en cómo trabajo el audio.</p>
+      <h2 class="h2"><span>Sobre mí</span></h2>
+      <p class="lede">Estudios, liderazgo y lo que hago fuera del PC.</p>
       <div class="cols">
         <div>
-          <div class="entry"><h3>Formación</h3></div>
-          <div class="entry">
-            <span class="when">2022 – actualidad · 5º curso</span>
-            <p><strong>Grado en Desarrollo de Videojuegos</strong>, Universidad Complutense de Madrid.</p>
-          </div>
-          <div class="entry">
-            <span class="when">Piano</span>
-            <p><strong>Grado Elemental de Música</strong>, Conservatorio G. Martín Tenllado. Una base que me ayuda a diseñar audio e integrarlo con FMOD.</p>
-          </div>
-          <div class="entry">
-            <span class="when">Idiomas</span>
-            <p>Español nativo · Inglés B2 profesional.</p>
-          </div>
+          <h3>Formación</h3>
+          <div class="entry"><b>2022 – hoy</b><p>Grado en Desarrollo de Videojuegos, Universidad Complutense de Madrid. Estoy en quinto.</p></div>
+          <div class="entry"><b>Piano</b><p>Grado Elemental de Música, Conservatorio G. Martín Tenllado.</p></div>
+          <div class="entry"><b>Idiomas</b><p>Español nativo, inglés B2.</p></div>
         </div>
         <div>
-          <div class="entry"><h3>Experiencia y liderazgo</h3></div>
-          <div class="entry">
-            <span class="when">Presidente</span>
-            <p><strong>Club Deportivo UCM</strong>. Gestión de presupuestos, creación de nuevos equipos y organización de torneos universitarios.</p>
-          </div>
-          <div class="entry">
-            <span class="when">2024 – actualidad</span>
-            <p><strong>Árbitro (FMV) y logística en Scouts</strong>. Decisiones rápidas bajo presión, gestión de conflictos y trabajo en equipo intensivo.</p>
-          </div>
+          <h3>Experiencia y liderazgo</h3>
+          <div class="entry"><b>Presidente</b><p>Club Deportivo de la UCM: presupuestos, creación de equipos y organización de torneos universitarios.</p></div>
+          <div class="entry"><b>2024 – hoy</b><p>Árbitro (FMV) y logística en Scouts. Decisiones rápidas bajo presión y trabajo en equipo intensivo.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contacto">
+  <section class="contact" id="contacto">
     <div class="wrap">
-      <h2 class="title">Contacto</h2>
-      <p class="section-intro">Si buscas a alguien para una beca o un puesto junior en gameplay, sistemas o audio, escríbeme.</p>
-      <div class="contact">
-        <a href="mailto:javiertiradorios@gmail.com">javiertiradorios@gmail.com</a>
-        <button class="copy" id="copy" type="button">Copiar correo</button>
+      <h2>Escríbeme</h2>
+      <p>Si buscas a alguien para una beca o un puesto junior en gameplay, sistemas o audio, mi correo es este:</p>
+      <a class="mail" href="mailto:javiertiradorios@gmail.com">javiertiradorios@gmail.com</a>
+      <div class="also-links">
         <a href="https://www.linkedin.com/in/javier-tirado-rios-4546533ab/">LinkedIn</a>
         <a href="https://github.com/Vivu24">GitHub</a>
         <a href="https://vivu.itch.io/">itch.io</a>
-        <!-- TODO: botón para descargar el CV en PDF: <a href="cv-javier-tirado.pdf">Descargar CV</a> -->
+        <!-- TODO: enlace al CV en PDF: <a href="cv-javier-tirado.pdf">CV en PDF</a> -->
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap foot"><span>Javier Tirado Ríos · Madrid</span><a href="#inicio">Volver arriba</a></div>
+  <div class="wrap"><span>Javier Tirado Ríos · Madrid</span><a href="#top">Volver arriba</a></div>
 </footer>
 
 <script>
 (function () {
-  var root = document.documentElement;
-  try { var saved = localStorage.getItem('jt-theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
-  function current() {
-    var t = root.getAttribute('data-theme');
-    if (t) return t;
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  var themeBtn = document.getElementById('theme');
-  function label() { themeBtn.textContent = current() === 'dark' ? 'Modo claro' : 'Modo oscuro'; }
-  label();
-  themeBtn.addEventListener('click', function () {
-    var next = current() === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('jt-theme', next); } catch (e) {}
-    label();
-  });
-
-  var buttons = document.querySelectorAll('.filters button');
-  var cards = document.querySelectorAll('.minor .card');
-  buttons.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var f = b.getAttribute('data-filter');
-      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      cards.forEach(function (c) {
-        var cat = c.getAttribute('data-cat') || '';
-        c.hidden = f !== 'all' && f.split(' ').indexOf(cat) === -1;
-      });
-    });
-  });
-
-  if ('IntersectionObserver' in window) {
-    var links = {};
-    document.querySelectorAll('.nav a.link').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
-          if (links[en.target.id]) links[en.target.id].setAttribute('aria-current', 'true');
-        }
-      });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    Object.keys(links).forEach(function (k) { var el = document.getElementById(k); if (el) io.observe(el); });
-  }
-
-  var copy = document.getElementById('copy');
-  copy.addEventListener('click', function () {
-    var done = function (t) { copy.textContent = t; setTimeout(function () { copy.textContent = 'Copiar correo'; }, 2000); };
-    try {
-      navigator.clipboard.writeText('javiertiradorios@gmail.com').then(function () { done('Copiado'); }, function () { done('Cópialo a mano'); });
-    } catch (e) { done('Cópialo a mano'); }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var touch = window.matchMedia && window.matchMedia('(hover: none)').matches;
+  document.querySelectorAll('.shot').forEach(function (shot) {
+    var v = shot.querySelector('video');
+    if (!v) return;
+    v.addEventListener('loadedmetadata', function () { shot.classList.add('has-preview'); });
+    function play() {
+      if (reduce || !v.isConnected) return;
+      shot.classList.add('playing');
+      try { var p = v.play(); if (p && p.catch) p.catch(function () { shot.classList.remove('playing'); }); } catch (e) { shot.classList.remove('playing'); }
+    }
+    function stop() {
+      if (!v.isConnected) return;
+      try { v.pause(); v.currentTime = 0; } catch (e) {}
+      shot.classList.remove('playing');
+    }
+    shot.addEventListener('mouseenter', play);
+    shot.addEventListener('mouseleave', stop);
+    if (touch && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) play(); else stop(); });
+      }, { threshold: 0.6 }).observe(shot);
+    }
   });
 })();
 </script>
