@@ -8,6 +8,11 @@
 <meta property="og:title" content="Javier Tirado Ríos · Programador de gameplay">
 <meta property="og:description" content="Unity, C++ y audio con FMOD. Nominado al Premio Innovación de Gamepolis 2023.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://vivu24.github.io/">
+<meta property="og:image" content="https://vivu24.github.io/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff4a1c'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='none' stroke='%23141414' stroke-width='3'/%3E%3Ctext x='16' y='22' font-size='14' font-weight='900' text-anchor='middle' fill='%23141414' font-family='Arial Black,sans-serif'%3EJT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,7 +208,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: s
   .poster { min-height: 440px; }
   .project { grid-template-columns: 1fr; }
   .project:nth-child(even) .shot { order: 0; border-left: 0; }
-  .shot, .project:nth-child(even) .shot { border-right: 0; border-bottom: 2px solid var(--ink); min-height: 240px; }
+  .shot, .project:nth-child(even) .shot { border-right: 0; border-bottom: 2px solid var(--ink); display: block; min-height: 0; height: 0; padding-bottom: calc((100% - 32px) * .5625 + 32px); }
+  .shot .ghost { position: absolute; inset: 0; display: grid; place-items: center; }
   .specs > div { grid-template-columns: 1fr; }
   .block { padding-block: 52px; }
 }
