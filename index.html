@@ -123,6 +123,7 @@ h1 .hl { background: linear-gradient(transparent 62%, var(--hl) 62%); display: i
 .shot video { position: absolute; inset: 16px; width: calc(100% - 32px); height: calc(100% - 32px); object-fit: cover; border: 2px solid var(--fixed-ink); background: #000; opacity: 0; transition: opacity .2s; }
 .shot.playing video { opacity: 1; }
 .shot.c-green img, .shot.c-green video { object-fit: contain; background: #000; }
+.shot.fit img, .shot.fit video { background: #12a150; }
 .shot.has-preview::after { content: "▶ Vista previa"; position: absolute; left: 28px; bottom: 28px; padding: 3px 10px; background: var(--fixed-ink); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .03em; transition: opacity .2s; pointer-events: none; }
 .shot.playing.has-preview::after { opacity: 0; }
 @media (hover: none) { .shot.has-preview::after { display: none; } }
@@ -223,6 +224,7 @@ function fb(i) {
     <nav aria-label="Principal">
       <ul>
         <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#en-desarrollo">En desarrollo</a></li>
         <li><a href="#jams">Jams y otros</a></li>
         <li><a href="#como-trabajo">Cómo trabajo</a></li>
         <li><a href="#herramientas">Herramientas</a></li>
@@ -269,11 +271,11 @@ function fb(i) {
         </svg>
       </figure>
       <figure class="stamp s3">
-        <svg viewBox="0 0 200 200" role="img" aria-label="Segundo mejor juego, ConJamOn 2023. Venenis Doctrina.">
+        <svg viewBox="0 0 200 200" role="img" aria-label="Segundo mejor juego, ComJamOn 2023. Venenis Doctrina.">
           <defs><path id="p3" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
           <circle class="bg" cx="100" cy="100" r="96"/>
           <circle class="ring" cx="100" cy="100" r="62"/>
-          <text font-size="12.5"><textPath href="#p3" textLength="478" lengthAdjust="spacing">SEGUNDO MEJOR JUEGO · CONJAMON · VENENIS DOCTRINA ·</textPath></text>
+          <text font-size="12.5"><textPath href="#p3" textLength="478" lengthAdjust="spacing">SEGUNDO MEJOR JUEGO · COMJAMON · VENENIS DOCTRINA ·</textPath></text>
           <text class="big" x="100" y="108" text-anchor="middle" font-size="34">2º</text>
           <text x="100" y="126" text-anchor="middle" font-size="10" letter-spacing="1.2">2023</text>
         </svg>
@@ -367,6 +369,42 @@ function fb(i) {
     </div>
   </section>
 
+  <section class="block" id="en-desarrollo">
+    <div class="wrap">
+      <h2 class="h2"><span>En desarrollo</span></h2>
+      <p class="lede">En lo que estoy trabajando ahora.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="shot c-sun">
+            <span class="ghost" aria-hidden="true">II</span>
+            <img style="object-position:left top" src="media/clichea-2/poster.jpg" alt="Combate contra el Gólem Guardián en Clichéa II" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/clichea-2/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
+          </div>
+          <div class="info">
+            <h3>Clichéa II</h3>
+            <p class="meta">En solitario · RPG de acción</p>
+            <p class="txt">Combate físico y magia en tiempo real, en un mundo de fantasía medieval con toques de parodia. El primer jefe es el Gólem Guardián. Es la secuela de mi primer juego, con modelos propios en low poly.</p>
+            <p class="stack">Unity, C#, Blender</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="shot c-green fit">
+            <span class="ghost" aria-hidden="true">K1</span>
+            <img src="media/voley-coach/poster.jpg" alt="Voley Coach: partido en directo e imagen resumen" loading="lazy" onerror="fb(this)">
+            <video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="media/voley-coach/preview.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
+          </div>
+          <div class="info">
+            <h3>Voley Coach</h3>
+            <p class="meta">Proyecto personal · App para entrenadores de voleibol</p>
+            <p class="txt">Marcador, rotaciones y acciones en directo desde la banda. Después calcula las estadísticas del equipo y de cada jugador, y genera una imagen del partido para compartir. La uso con el equipo que entreno.</p>
+            <p class="stack">PWA, Android</p>
+          </div>
+        </article>
+      </div>
+      <p class="also">También en desarrollo: <b>Ale Joyride</b>, un juego en equipo estilo jetpack para móvil y ordenador, con Android Studio, Java y Kotlin.</p>
+    </div>
+  </section>
+
   <section class="block" id="google-play">
     <div class="wrap">
       <h2 class="h2"><span>Publicados en Google Play</span></h2>
@@ -406,7 +444,7 @@ function fb(i) {
       <p class="lede">Juegos de jam, prototipos, trabajos de clase y mis primeros proyectos.</p>
       <div class="cards">
         <div class="card hl">
-          <p class="ev">ConJamOn 2023 · Unity · 3D</p>
+          <p class="ev">ComJamOn 2023 · Unity · 3D</p>
           <h3>Venenis Doctrina</h3>
           <p class="d"><b>Segundo mejor juego.</b> Eres el peor boticario del pueblo y el único: mezcla pigmentos de slimes para hacer pociones.</p>
           <div class="links"><a href="https://vivu.itch.io/venenis-doctrina">Ver en itch.io</a><a href="https://www.youtube.com/watch?v=TM1O-h14bwI">Ver vídeo</a></div>
@@ -430,13 +468,13 @@ function fb(i) {
           <div class="links"><a href="https://vivu.itch.io/make-me-act">Ver en itch.io</a></div>
         </div>
         <div class="card">
-          <p class="ev">ConJamOn 2024 · 3D</p>
+          <p class="ev">ComJamOn 2024 · 3D</p>
           <h3>Vodka Krasnaya</h3>
           <p class="d">RTS en 3D ambientado en tierras soviéticas.</p>
           <div class="links"><a href="https://rayian.itch.io/vodkakrasnaya">Ver en itch.io</a></div>
         </div>
         <div class="card">
-          <p class="ev">ConJamOn 2025</p>
+          <p class="ev">ComJamOn 2025</p>
           <h3>Ikebana</h3>
           <p class="d">Simulador de herboristería.</p>
           <div class="links"><a href="https://m00nhun7r3ss.itch.io/ikebana">Ver en itch.io</a></div>
@@ -458,12 +496,6 @@ function fb(i) {
           <h3>Take care of Slotty</h3>
           <p class="d">Mascota virtual en realidad aumentada, proyecto de una asignatura.</p>
           <div class="links"><a href="https://okoli.itch.io/take-care-of-slotty">Ver en itch.io</a></div>
-        </div>
-        <div class="card">
-          <p class="ev">En desarrollo · Android Studio · Java y Kotlin</p>
-          <h3>Ale Joyride</h3>
-          <p class="d">Juego estilo jetpack para móvil y ordenador.</p>
-          <!-- TODO: vídeo y enlace cuando esté terminado -->
         </div>
         <div class="card">
           <p class="ev">Primer proyecto serio · RPG Maker · 2022</p>
@@ -532,7 +564,7 @@ function fb(i) {
         </div>
         <div>
           <h3>Experiencia y liderazgo</h3>
-          <div class="entry"><b>Presidente</b><p>Club Deportivo de la UCM: presupuestos, creación de equipos y organización de torneos universitarios.</p></div>
+          <div class="entry"><b>2025 – hoy</b><p>Presidente del club deportivo de la Facultad de Informática (UCM): presupuestos, creación de equipos y organización de torneos universitarios.</p></div>
           <div class="entry"><b>2024 – hoy</b><p>Árbitro (FMV) y logística en Scouts. Decisiones rápidas bajo presión y trabajo en equipo intensivo.</p></div>
         </div>
       </div>
